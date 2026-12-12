@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>Assets\volume-booster.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\volume-booster.ico" LogicalName="VolumeBooster.AppIcon.ico" />
+    <ProjectReference Include="..\VolumeBooster.Core\VolumeBooster.Core.csproj" />
+  </ItemGroup>
+</Project>

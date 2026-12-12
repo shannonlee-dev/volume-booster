@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VolumeBooster.ConsoleHost/VolumeBooster.ConsoleHost.csproj" />
+    <Project Path="src/VolumeBooster.Core/VolumeBooster.Core.csproj" />
+    <Project Path="src/VolumeBooster/VolumeBooster.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VolumeBooster.Tests/VolumeBooster.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/VolumeBooster.SelfTest/VolumeBooster.SelfTest.csproj" />
+  </Folder>
+</Solution>
